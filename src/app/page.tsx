@@ -246,7 +246,7 @@ export default function Home() {
             transition={{ duration: 0.6 }}
           >
             <a 
-              href="mailto:hello@example.com" 
+              href="mailto:hetanshshah2111@gmail.com" 
               className="inline-block font-heading text-3xl md:text-5xl lg:text-7xl hover:text-accent transition-colors duration-300 relative group"
             >
               Start a Conversation
@@ -254,15 +254,15 @@ export default function Home() {
             </a>
 
             <div className="mt-20 flex justify-center gap-8 md:gap-12">
-              <a href="#" className="flex items-center gap-3 text-secondary hover:text-primary transition-colors font-mono text-sm uppercase tracking-wider group">
+              <a href="https://github.com/Hetansh20" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-secondary hover:text-primary transition-colors font-mono text-sm uppercase tracking-wider group">
                 <ExternalLink className="w-5 h-5 group-hover:text-accent transition-colors" />
                 <span>Hetansh20</span>
               </a>
-              <a href="#" className="flex items-center gap-3 text-secondary hover:text-primary transition-colors font-mono text-sm uppercase tracking-wider group">
+              <a href="https://www.linkedin.com/in/hetansh-shah-581732239" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-secondary hover:text-primary transition-colors font-mono text-sm uppercase tracking-wider group">
                 <ExternalLink className="w-5 h-5 group-hover:text-accent transition-colors" />
                 <span>LinkedIn</span>
               </a>
-              <a href="mailto:hello@example.com" className="flex items-center gap-3 text-secondary hover:text-primary transition-colors font-mono text-sm uppercase tracking-wider group">
+              <a href="mailto:hetanshshah2111@gmail.com" className="flex items-center gap-3 text-secondary hover:text-primary transition-colors font-mono text-sm uppercase tracking-wider group">
                 <Mail className="w-5 h-5 group-hover:text-accent transition-colors" />
                 <span>Email</span>
               </a>
